@@ -1,0 +1,9 @@
+# VM data directory (contains disk images and ISOs)
+vm-data/
+
+# Backup files
+*.bak
+*~
+
+# MacOS
+.DS_Store
